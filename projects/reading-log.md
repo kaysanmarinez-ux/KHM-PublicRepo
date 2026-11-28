@@ -2,7 +2,7 @@
 
 Reading Log is a small browser-based library for recording books, tracking progress, and reviewing reading history.
 
-[Open Reading Log](https://reading-log.kaysan-marinez.chatgpt.site/) and create a profile with a unique test password. The profile and library stay in the current browser.
+[Open Reading Log](https://reading-log.kaysan-marinez.chatgpt.site/?guest=1) to go straight to your guest library. Books and reading progress stay in the current browser.
 
 ## Implementation
 
