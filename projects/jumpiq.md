@@ -2,6 +2,12 @@
 
 JumpIQ helps high jump athletes connect a video review to their next training session. The dashboard brings together readiness, video feedback, training, nutrition, and a coaching view.
 
+## Use JumpIQ
+
+[Open JumpIQ](https://jumpiq.kaysan-marinez.chatgpt.site/) and pick **Review** to explore a sample jump. The [interactive prototype](https://jumpiq-prototype.kaysan-marinez.chatgpt.site/) also lets you enter a readiness check-in and calculate a training or nutrition plan.
+
+The hosted app uses sample reviews. Live video processing requires the FastAPI backend.
+
 ## Implementation
 
 - A Next.js and TypeScript frontend breaks the workflow into a dashboard, video upload and review, training, nutrition, and coaching screens.

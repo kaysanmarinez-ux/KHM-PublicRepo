@@ -4,7 +4,9 @@ InterestConnect helps people find others with shared interests and turn a first 
 
 ## Try it
 
-Open the [hosted demo](https://interestconnect-demo.kaysan-marinez.chatgpt.site/) to see the member landing page and discovery flow.
+Open the [member app](https://interestconnect-web.kaysan-marinez.chatgpt.site/#sign-in). Sign in with username `demo` and password `Demo2026!` to explore discovery, groups, events, and messaging. The public member build uses sample data and saves activity in your browser.
+
+[Open the original InterestConnect site](https://interestconnect-demo.kaysan-marinez.chatgpt.site/) to use an existing account.
 
 ## Implementation
 

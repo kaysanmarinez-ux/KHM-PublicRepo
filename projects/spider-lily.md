@@ -2,6 +2,8 @@
 
 Spider Lily is a creative-coding project that lets a viewer control a 3D flower with their hands. One hand controls growth. The other controls how far the flowers open.
 
+[Open Spider Lily](https://spider-lily.kaysan-marinez.chatgpt.site/). The flower starts in an automatic animation mode. Enable your camera and press **D** to switch to hand control.
+
 ## Implementation
 
 - MediaPipe Hand Landmarker measures the distance between thumb and index finger on each hand.
