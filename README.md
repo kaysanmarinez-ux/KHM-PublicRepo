@@ -12,7 +12,6 @@ Selected work from a summer app-development internship. These projects explore h
 | **CareerHub** | Brings job and internship discovery, application tracking, and reusable materials into one workspace. | [Application Portal](https://careerhub-application-portal.kaysan-marinez.chatgpt.site/) · [Editorial Remix](https://careerhub-editorial-remix.kaysan-marinez.chatgpt.site/) · [Project notes](projects/careerhub.md) |
 | **InterestConnect** | Helps people discover groups and events through shared interests. | [Open the member app](https://interestconnect-web.kaysan-marinez.chatgpt.site/) · [Project notes](projects/interestconnect.md) |
 | **HandWave** | Uses the Mac camera to turn hand gestures into pointer, scroll, and click controls. | [Try HandWave in your browser](https://handwave-preview.kaysan-marinez.chatgpt.site/) · [macOS app write-up](projects/handwave.md) |
-| **Spider Lily** | Translates hand gestures into the growth and bloom of a procedural 3D flower. | [Open Spider Lily](https://spider-lily.kaysan-marinez.chatgpt.site/) · [Project notes](projects/spider-lily.md) |
 | **Reading Log** | Tracks books, progress, and reading history with a browser-local library. | [Open Reading Log](https://reading-log.kaysan-marinez.chatgpt.site/?guest=1) · [Project notes](projects/reading-log.md) |
 
 ## Demo logins
@@ -25,4 +24,4 @@ Use these sample accounts to open the regular applicant, member, or athlete work
 | [InterestConnect member app](https://interestconnect-web.kaysan-marinez.chatgpt.site/#sign-in) | `demo` | `Demo2026!` |
 | [ApexIQ Classic](https://apexiq-classic.kaysan-marinez.chatgpt.site/) and [ApexIQ dashboard variants](projects/apexiq.md#dashboard-variants) | `kaysan@apexiq.app` | `ApexDemo2026!` |
 
-ApexIQ’s main workspace, Spider Lily, and Reading Log open directly. Use the project notes for setup details and feature availability.
+ApexIQ’s main workspace and Reading Log open directly. Use the project notes for setup details and feature availability.
